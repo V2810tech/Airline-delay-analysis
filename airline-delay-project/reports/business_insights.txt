@@ -1,0 +1,17 @@
+AIRLINE FLIGHT DELAY ANALYSIS - BUSINESS INSIGHTS
+Data: 2015 US DOT flights (random sample of 300,000 flights)
+
+KEY INSIGHTS
+1. About 18.0% of flights that flew arrived more than 15 minutes late, so 82.0% were on time.
+2. The average arrival delay is 4.5 minutes, but the median is -5 minutes. Most flights arrive early, and a few very late flights pull the average up.
+3. Hawaiian Airlines Inc. had the lowest late-flight rate (10.3%). Spirit Air Lines had the highest (28.2%).
+4. June had the highest share of late flights (22.8%). October had the lowest (12.0%).
+5. Late aircraft (40.0%) and airline-caused problems (32.1%) make up most delay minutes. Weather is only 5.0%.
+6. The cancellation rate is 1.53%. Weather is the top reason (53.8% of cancellations).
+7. Departure delay and arrival delay are strongly linked (correlation 0.95). Distance has almost no effect (correlation -0.03).
+
+RECOMMENDATIONS
+1. Focus on on-time departures. A flight that leaves late almost always arrives late.
+2. Give extra staff and aircraft buffer in the worst months (summer and winter peaks).
+3. Review turnaround planning, because late aircraft is the largest single cause of delay.
+4. Airlines with the highest late rates should learn from the best performers.
