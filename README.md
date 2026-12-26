@@ -1,6 +1,6 @@
 # Airline Passenger and Flight Delay Analysis
 
-Which airlines and airports see the most delays, and why? This project answers that using SQL, Python and Power BI.
+Which airlines see the most delays, and why? This project answers that using SQL, Python and Power BI.
 
 ## Dashboard
 
